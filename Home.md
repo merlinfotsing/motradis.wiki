@@ -8,6 +8,8 @@ To use our Service you don't need a bank account.  **learn More**
 
 Get Money back by participating in our refund Programme. **learn More**
 
+Send Money - **in 3 simple steps**
+
 
 
 
